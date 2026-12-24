@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm CrimsonHorizon26 🎨
 
-<!--
-**CrimsonHorizon26/CrimsonHorizon26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer who enjoys comics
 
-Here are some ideas to get you started:
+**Daily drivers:** `Java & Kotlin` · `Scala` · `Rust` · `Kotlin` · `Python & PyTorch` · `Rust & WebAssembly`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🎯 Interested in clean code and self-hosting
+- 💬 Ask me about distributed systems
+
+### Random fact
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Things I'm into
+
+- clean code
+- self-hosting
+- side projects
+
+### Spoken languages
+
+- Conversational Indonesian
